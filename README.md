@@ -111,7 +111,6 @@ Funciona desde el navegador y se puede **instalar en el celular o en el computad
 | 1 | Balance, movimientos, historial, perfil, fijos, app instalable | ✅ Publicada |
 | 2 | Estadísticas: categorías, comparación mensual, evolución del año | ✅ Publicada |
 | 3 | Base de datos, cuentas reales, confirmación de correo, sincronización entre dispositivos, recordatorios y notificaciones | ✅ Publicada |
-| 4 | Categorías personalizadas, presupuestos, metas de ahorro, exportación y reportes | 🔜 Próximamente |
 
 ---
 
