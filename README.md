@@ -15,7 +15,7 @@
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 ![Estado](https://img.shields.io/badge/estado-publicada-22C55E)
-![Fases](https://img.shields.io/badge/fases-4%20de%204-4A7FA7)
+![Fases](https://img.shields.io/badge/fases-3%20de%203-4A7FA7)
 ![Idioma](https://img.shields.io/badge/idioma-espa%C3%B1ol-1A3D63)
 ![Precio](https://img.shields.io/badge/precio-gratis-0A1931)
 
