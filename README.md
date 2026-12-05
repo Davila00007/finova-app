@@ -98,8 +98,8 @@ Funciona desde el navegador y se puede **instalar en el celular o en el computad
 | Área | Herramientas |
 | --- | --- |
 | **Interfaz** | ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white) ![React Router](https://img.shields.io/badge/React%20Router-CA4245?logo=reactrouter&logoColor=white) ![TanStack Query](https://img.shields.io/badge/TanStack%20Query-FF4154?logo=reactquery&logoColor=white) ![Lucide](https://img.shields.io/badge/Lucide-F56565?logo=lucide&logoColor=white) |
-| **Base de datos y cuentas** | ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) — autenticación, fotos de perfil y funciones del servidor |
-| **Notificaciones** | ![Web Push](https://img.shields.io/badge/Web%20Push-4A7FA7?logo=googlechrome&logoColor=white) ![Gmail](https://img.shields.io/badge/Correo-EA4335?logo=gmail&logoColor=white) — avisos programados con pg_cron |
+| **Base de datos y cuentas** | ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+| **Notificaciones** | ![Web Push](https://img.shields.io/badge/Web%20Push-4A7FA7?logo=googlechrome&logoColor=white) ![Gmail](https://img.shields.io/badge/Correo-EA4335?logo=gmail&logoColor=white) 
 | **App instalable** | ![PWA](https://img.shields.io/badge/PWA-5A0FC8?logo=pwa&logoColor=white) ![Workbox](https://img.shields.io/badge/Workbox-FF6F00?logo=google&logoColor=white) |
 | **Calidad** | ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=white) ![Speed Insights](https://img.shields.io/badge/Speed%20Insights-000000?logo=vercel&logoColor=white) |
 | **Publicación** | ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white) |
